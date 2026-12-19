@@ -95,6 +95,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Holvi Agentic Access](https://apis.io/agentic-access/holvi/holvi-agentic-access/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ConsentTokenResponse](https://apis.io/schemas/holvi/holvi-consent-token-response/)
+- [PaginatedPayments](https://apis.io/schemas/holvi/holvi-paginated-payments/)
+- [Payment](https://apis.io/schemas/holvi/holvi-payment/)
+- [PaymentAccount](https://apis.io/schemas/holvi/holvi-payment-account/)
+- [PaymentInitiationRequest](https://apis.io/schemas/holvi/holvi-payment-initiation-request/)
+- [VopPendingResponse](https://apis.io/schemas/holvi/holvi-vop-pending-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Holvi Context](https://apis.io/jsonld/holvi/holvi-context/)
+
 #### Collections (4)
 
 Postman and Open Collection request collections.
@@ -103,6 +120,12 @@ Postman and Open Collection request collections.
 - [Holvi PSD2 Account Information Consent API](https://apis.io/collections/holvi/open-holvi-consent-api/)
 - [Holvi PSD2 Account Information Payment Initiation API](https://apis.io/collections/holvi/open-holvi-payment-initiation-api/)
 - [Holvi PSD2 Account Information Third Party Provider API](https://apis.io/collections/holvi/open-holvi-third-party-provider-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Holvi API Rules](https://apis.io/rules/holvi/holvi-rules/)
 
 #### Security (2)
 
@@ -117,6 +140,12 @@ Published plans, tiers and prices.
 
 - [Holvi Plans Pricing](https://apis.io/plans/holvi/holvi-plans-pricing/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Holvi Finops](https://apis.io/finops/holvi/holvi-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -130,24 +159,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://support.holvi.com/hc/en-gb)
 - [Changelog](https://holvi.github.io/psd2-api/changelog.html)
 - [Blog](https://blog.holvi.com/)
+- [Security](https://www.holvi.com/security/)
 - [Terms of service](https://support.holvi.com/hc/en-gb/articles/33569262656402-Terms-of-Service)
 - [Privacy policy](https://support.holvi.com/hc/en-gb/articles/29831985498258-Privacy-Notice)
 - [GitHub](https://github.com/holvi)
+- [Status](https://status.holvi.com/)
 
 ## API Evangelist rating
 
-**Kin Score 43.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 45.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 50.7 |
-| Contract governance | 18.2 |
-| Operational transparency | 18.4 |
+| Contract quality | 55.7 |
+| Contract governance | 31.8 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 58.9 |
-| Access clarity | 38.2 |
+| Access clarity | 36.2 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 25.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,7 +189,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
-| OpenAPI Examples | — |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
@@ -172,8 +203,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.8** — Banking & Open Finance
+**Regulatory alignment 18.1** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/holvi/](https://apis.io/providers/holvi/).
 
